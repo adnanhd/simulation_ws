@@ -1,3 +1,9 @@
 [submodule "hector_gazebo"]
 	path = hector_gazebo
 	url = https://github.com/tu-darmstadt-ros-pkg/hector_gazebo
+[submodule "hector_quadrotor"]
+	path = hector_quadrotor
+	url = git@github.com:adnanhd/hector_quadrotor.git
+[submodule "teleop_twist_keyboard"]
+	path = teleop_twist_keyboard
+	url = git@github.com:adnanhd/teleop_twist_keyboard.git
